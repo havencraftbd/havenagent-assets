@@ -9,7 +9,7 @@ jobs:
   mirror:
     runs-on: ubuntu-latest
     steps:
-      - name: Download, verify SHA-256, and upload rootfs-v2
+      - name: Download, verify SHA-256, and publish rootfs-v2
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -20,4 +20,11 @@ jobs:
           GOT_SHA=$(sha256sum "$ASSET" | awk '{print $1}')
           echo "SHA256: $GOT_SHA"
           [ "$GOT_SHA" = "$EXPECTED_SHA" ]
-          gh release upload rootfs-v2 "$ASSET" --clobber -R "${{ github.repository }}"
+          if gh release view rootfs-v2 -R "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload rootfs-v2 "$ASSET" --clobber -R "${{ github.repository }}"
+          else
+            gh release create rootfs-v2 "$ASSET" \
+              -R "${{ github.repository }}" \
+              --title "HavenAgent Linux Environment (rootfs-v2)" \
+              --notes "Preconfigured arm64 Linux environment rootfs archive for HavenAgent by Haven Team."
+          fi
