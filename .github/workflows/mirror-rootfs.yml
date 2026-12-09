@@ -1,0 +1,23 @@
+name: Mirror Rootfs Asset
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download, verify SHA-256, and upload rootfs-v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ASSET="bootrapz_2026-11-19.zip"
+          EXPECTED_SHA="1fbf9c908375184a8c33c1ea6defbe9f74291488efee74f2760a08604a6f354b"
+          curl -fL --retry 3 -o "$ASSET" "https://github.com/antigem/antigem/releases/download/rootfs-v2/$ASSET"
+          GOT_SHA=$(sha256sum "$ASSET" | awk '{print $1}')
+          echo "SHA256: $GOT_SHA"
+          [ "$GOT_SHA" = "$EXPECTED_SHA" ]
+          gh release upload rootfs-v2 "$ASSET" --clobber -R "${{ github.repository }}"
