@@ -9,22 +9,23 @@ jobs:
   mirror:
     runs-on: ubuntu-latest
     steps:
-      - name: Download, verify SHA-256, and publish rootfs-v2
+      - name: Repack rootfs with .havenagent folders and publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          ASSET="bootrapz_2026-11-19.zip"
-          EXPECTED_SHA="1fbf9c908375184a8c33c1ea6defbe9f74291488efee74f2760a08604a6f354b"
-          curl -fL --retry 3 -o "$ASSET" "https://github.com/antigem/antigem/releases/download/rootfs-v2/$ASSET"
-          GOT_SHA=$(sha256sum "$ASSET" | awk '{print $1}')
-          echo "SHA256: $GOT_SHA"
-          [ "$GOT_SHA" = "$EXPECTED_SHA" ]
-          if gh release view rootfs-v2 -R "${{ github.repository }}" >/dev/null 2>&1; then
-            gh release upload rootfs-v2 "$ASSET" --clobber -R "${{ github.repository }}"
-          else
-            gh release create rootfs-v2 "$ASSET" \
-              -R "${{ github.repository }}" \
-              --title "HavenAgent Linux Environment (rootfs-v2)" \
-              --notes "Preconfigured arm64 Linux environment rootfs archive for HavenAgent by Haven Team."
-          fi
+          SRC="bootrapz_2026-11-19.zip"
+          OUT="havenagent-rootfs-arm64.zip"
+          curl -fL --retry 3 -o "$SRC" "https://github.com/havencraftbd/havenagent-assets/releases/download/rootfs-v2/$SRC"
+          mkdir -p work
+          unzip -q "$SRC" -d work
+          [ -d work/home/.antigem ] && mv work/home/.antigem work/home/.havenagent
+          [ -d work/home/.antigem_bridge ] && mv work/home/.antigem_bridge work/home/.havenagent_bridge
+          (cd work && zip -qry "../$OUT" .)
+          SIZE=$(stat -c %s "$OUT")
+          SHA=$(sha256sum "$OUT" | awk '{print $1}')
+          echo "NEW_ASSET=$OUT"
+          echo "NEW_SIZE=$SIZE"
+          echo "NEW_SHA256=$SHA"
+          gh release upload rootfs-v2 "$OUT" --clobber -R "${{ github.repository }}"
+          gh release delete-asset rootfs-v2 "$SRC" --yes -R "${{ github.repository }}" || true
