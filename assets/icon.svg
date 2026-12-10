@@ -1,66 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
-  <!-- HavenAgent Prism icon styled with HavenCraftBD Cyan/Teal & Warm Gold/Amber brand palette -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <clipPath id="shape"><rect x="18" y="18" width="72" height="72" rx="16" ry="16"/></clipPath>
-    <radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="54" cy="28" r="82">
-      <stop offset="0" stop-color="#123047"/>
-      <stop offset="0.55" stop-color="#091A29"/>
-      <stop offset="1" stop-color="#040B12"/>
+    <radialGradient id="bgGrad" cx="50%" cy="22%" r="82%">
+      <stop offset="0%" stop-color="#293949"/>
+      <stop offset="58%" stop-color="#1C2733"/>
+      <stop offset="100%" stop-color="#111922"/>
     </radialGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#FFD84D" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#22B8F0" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#22B8F0" stop-opacity="0"/>
+    <radialGradient id="subtleGlow" cx="50%" cy="52%" r="45%">
+      <stop offset="0%" stop-color="#E8B06C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E8B06C" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="crownShine" gradientUnits="userSpaceOnUse" x1="31" y1="33" x2="77" y2="45">
-      <stop offset="0" stop-color="#5CF2E6" stop-opacity="0.32"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#084B78" stop-opacity="0.2"/>
+    <linearGradient id="topFaceGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8E7C8"/>
+      <stop offset="100%" stop-color="#E5C794"/>
     </linearGradient>
-    <linearGradient id="crownLight" gradientUnits="userSpaceOnUse" x1="0" y1="38" x2="0" y2="45">
-      <stop offset="0" stop-color="#2CD4C6" stop-opacity="0"/>
-      <stop offset="1" stop-color="#FFD84D" stop-opacity="0.32"/>
+    <linearGradient id="leftFaceGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#EBB470"/>
+      <stop offset="100%" stop-color="#C7823D"/>
     </linearGradient>
-    <linearGradient id="pavShade" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="0" y2="75">
-      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="1" stop-color="#04101C" stop-opacity="0.35"/>
+    <linearGradient id="rightFaceGrad" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#E0A562"/>
+      <stop offset="100%" stop-color="#BD7736"/>
     </linearGradient>
-    <linearGradient id="pavGold" gradientUnits="userSpaceOnUse" x1="47" y1="50" x2="60" y2="74">
-      <stop offset="0" stop-color="#FFE47A"/>
-      <stop offset="0.5" stop-color="#F7B724"/>
-      <stop offset="1" stop-color="#D97700"/>
-    </linearGradient>
-    <linearGradient id="seam" gradientUnits="userSpaceOnUse" x1="29" y1="47.5" x2="79" y2="47.5">
-      <stop offset="0" stop-color="#2CD4C6" stop-opacity="0"/>
-      <stop offset="0.2" stop-color="#2CD4C6"/>
-      <stop offset="0.45" stop-color="#FFFFFF"/>
-      <stop offset="0.72" stop-color="#FFD84D"/>
-      <stop offset="0.88" stop-color="#F59E0B"/>
-      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    <linearGradient id="promptGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9B26E"/>
+      <stop offset="100%" stop-color="#C7823E"/>
     </linearGradient>
   </defs>
-  <g clip-path="url(#shape)">
-    <rect x="0" y="0" width="108" height="108" fill="url(#bg)"/>
-    <ellipse cx="54" cy="47.5" rx="30" ry="8" fill="url(#glow)"/>
-    <!-- Crown (Haven Teal -> Sky Cyan -> Deep Ocean Blue) -->
-    <path fill="#1CA3EC" d="M41,33L67,33L77,45L31,45Z"/>
-    <path fill="#2CD4C6" d="M41,33L31,45L47.5,45Z"/>
-    <path fill="#7BF2EA" d="M41,33L54,33L47.5,45Z"/>
-    <path fill="#38C6F4" d="M54,33L47.5,45L60.5,45Z"/>
-    <path fill="#1484C6" d="M54,33L67,33L60.5,45Z"/>
-    <path fill="#0B5A91" d="M67,33L60.5,45L77,45Z"/>
-    <path fill="url(#crownShine)" d="M41,33L67,33L77,45L31,45Z"/>
-    <path fill="url(#crownLight)" d="M41,33L67,33L77,45L31,45Z"/>
-    <path d="M41,33L67,33" stroke="#A6FFF8" stroke-opacity="0.75" stroke-width="0.9" stroke-linecap="round"/>
-    <!-- Pavilion (Deep Ocean Blue wings + Warm Haven Gold core) -->
-    <path fill="#0D639B" d="M31,50L77,50L54,75Z"/>
-    <path fill="#1687C8" d="M31,50L47.5,50L54,75Z"/>
-    <path fill="url(#pavGold)" d="M47.5,50L60.5,50L54,75Z"/>
-    <path fill="#FFE066" d="M47.5,50L54,50L54,75Z"/>
-    <path fill="#E08200" d="M54,50L60.5,50L54,75Z"/>
-    <path fill="#083F69" d="M60.5,50L77,50L54,75Z"/>
-    <path fill="url(#pavShade)" d="M31,50L77,50L54,75Z"/>
-    <!-- Seam of light (Teal -> White -> Gold) -->
-    <path fill="url(#seam)" d="M29.6,46.8H78.4A0.7,0.7 0,0 1,78.4 48.2H29.6A0.7,0.7 0,0 1,29.6 46.8Z"/>
-  </g>
+
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bgGrad)" stroke="#384B5C" stroke-width="4"/>
+  <circle cx="256" cy="264" r="220" fill="url(#subtleGlow)"/>
+
+  <!-- Top Face: Isometric H -->
+  <path d="M256.00,250.00L202.84,219.31L260.43,186.06L205.66,154.44L148.08,187.69L94.92,157.00L256.00,64.00L309.16,94.69L251.57,127.94L306.34,159.56L363.92,126.31L417.08,157.00Z" fill="url(#topFaceGrad)"/>
+
+  <!-- Left Face: Isometric H -->
+  <path d="M94.92,179.23L145.37,208.36L145.37,271.20L195.08,299.89L195.08,237.06L245.53,266.19L245.53,441.96L195.08,412.83L195.08,349.99L145.37,321.29L145.37,384.13L94.92,355.00Z" fill="url(#leftFaceGrad)"/>
+
+  <!-- Right Face: Isometric Open Terminal Frame -->
+  <path d="M417.08,179.23L417.08,355.00L266.47,441.96L266.47,424.29L401.78,346.16L401.78,188.06Z" fill="url(#rightFaceGrad)"/>
+
+  <!-- Right Face: Isometric Terminal Prompt >_ -->
+  <path d="M291.44,302.92L328.49,311.29L291.44,375.46" fill="none" stroke="url(#promptGrad)" stroke-width="18.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M342.98,345.70L383.25,322.45" fill="none" stroke="url(#promptGrad)" stroke-width="18.5" stroke-linecap="round"/>
 </svg>
