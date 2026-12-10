@@ -99,6 +99,9 @@ HavenAgent runs the **official CLIs** inside its native on-device Linux environm
 3. Launch **HavenAgent** and follow the first-run setup to install the built-in Linux environment.
 4. Go to **Settings → Agents** to enable and sign in to your preferred AI coding agents.
 
+> [!NOTE]
+> **Google Play Protect notice during install:** HavenAgent targets Android 9 (`targetSdk 28`) — just like official **Termux** — so Android allows running native Linux binaries (`bash`, `git`, `node`, `python`, AI agent CLIs) inside the app without root. If Google Play Protect shows *"This app was built for an older version of Android"* or asks to scan the APK, tap **More details → Install anyway** (or **Scan app**).
+
 ---
 
 ## 📋 Requirements
