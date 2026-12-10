@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
+  <!-- HavenAgent Prism icon styled with HavenCraftBD Cyan/Teal & Warm Gold/Amber brand palette -->
+  <defs>
+    <clipPath id="shape"><rect x="18" y="18" width="72" height="72" rx="16" ry="16"/></clipPath>
+    <radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="54" cy="28" r="82">
+      <stop offset="0" stop-color="#123047"/>
+      <stop offset="0.55" stop-color="#091A29"/>
+      <stop offset="1" stop-color="#040B12"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#FFD84D" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#22B8F0" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22B8F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crownShine" gradientUnits="userSpaceOnUse" x1="31" y1="33" x2="77" y2="45">
+      <stop offset="0" stop-color="#5CF2E6" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#084B78" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="crownLight" gradientUnits="userSpaceOnUse" x1="0" y1="38" x2="0" y2="45">
+      <stop offset="0" stop-color="#2CD4C6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFD84D" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="pavShade" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="0" y2="75">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#04101C" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="pavGold" gradientUnits="userSpaceOnUse" x1="47" y1="50" x2="60" y2="74">
+      <stop offset="0" stop-color="#FFE47A"/>
+      <stop offset="0.5" stop-color="#F7B724"/>
+      <stop offset="1" stop-color="#D97700"/>
+    </linearGradient>
+    <linearGradient id="seam" gradientUnits="userSpaceOnUse" x1="29" y1="47.5" x2="79" y2="47.5">
+      <stop offset="0" stop-color="#2CD4C6" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#2CD4C6"/>
+      <stop offset="0.45" stop-color="#FFFFFF"/>
+      <stop offset="0.72" stop-color="#FFD84D"/>
+      <stop offset="0.88" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bg)"/>
+    <ellipse cx="54" cy="47.5" rx="30" ry="8" fill="url(#glow)"/>
+    <!-- Crown (Haven Teal -> Sky Cyan -> Deep Ocean Blue) -->
+    <path fill="#1CA3EC" d="M41,33L67,33L77,45L31,45Z"/>
+    <path fill="#2CD4C6" d="M41,33L31,45L47.5,45Z"/>
+    <path fill="#7BF2EA" d="M41,33L54,33L47.5,45Z"/>
+    <path fill="#38C6F4" d="M54,33L47.5,45L60.5,45Z"/>
+    <path fill="#1484C6" d="M54,33L67,33L60.5,45Z"/>
+    <path fill="#0B5A91" d="M67,33L60.5,45L77,45Z"/>
+    <path fill="url(#crownShine)" d="M41,33L67,33L77,45L31,45Z"/>
+    <path fill="url(#crownLight)" d="M41,33L67,33L77,45L31,45Z"/>
+    <path d="M41,33L67,33" stroke="#A6FFF8" stroke-opacity="0.75" stroke-width="0.9" stroke-linecap="round"/>
+    <!-- Pavilion (Deep Ocean Blue wings + Warm Haven Gold core) -->
+    <path fill="#0D639B" d="M31,50L77,50L54,75Z"/>
+    <path fill="#1687C8" d="M31,50L47.5,50L54,75Z"/>
+    <path fill="url(#pavGold)" d="M47.5,50L60.5,50L54,75Z"/>
+    <path fill="#FFE066" d="M47.5,50L54,50L54,75Z"/>
+    <path fill="#E08200" d="M54,50L60.5,50L54,75Z"/>
+    <path fill="#083F69" d="M60.5,50L77,50L54,75Z"/>
+    <path fill="url(#pavShade)" d="M31,50L77,50L54,75Z"/>
+    <!-- Seam of light (Teal -> White -> Gold) -->
+    <path fill="url(#seam)" d="M29.6,46.8H78.4A0.7,0.7 0,0 1,78.4 48.2H29.6A0.7,0.7 0,0 1,29.6 46.8Z"/>
+  </g>
+</svg>
