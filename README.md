@@ -239,9 +239,9 @@ No. HavenAgent is 100% free, ad-free, zero-tracking, and local-first. Your crede
 
 ## ⚖️ Disclaimer & License
 
-**HavenAgent** is an independent project maintained by **Haven Team**. It is not affiliated with, endorsed by, or sponsored by Google, OpenAI, OpenCode, DeepSeek, or any other AI provider. All product names and trademarks belong to their respective owners.
+**HavenAgent** is an independent freeware project maintained by **Haven Team** (`100% Free · No Ads · Zero Tracking`). It is not affiliated with, endorsed by, or sponsored by Google, OpenAI, OpenCode, DeepSeek, or any other AI provider. All product names and trademarks belong to their respective owners.
 
-Built with open-source components including Termux libraries under [`LICENSE`](LICENSE).
+Licensed under the [**HavenAgent Freeware License**](LICENSE) (All Rights Reserved; third-party open-source components remain under their respective licenses).
 
 <div align="center">
   <sub>Made with ❤️ by <strong>Haven Team</strong></sub>
