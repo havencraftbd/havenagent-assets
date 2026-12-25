@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HavenAgent — Native AI Coding Studio & Linux Workspace for Android</title>
+  <meta name="description" content="Run Antigravity, Codex, OpenCode, DeepSeek Harness, and Muse AI inside a native Linux environment on Android — with IDE, SFTP file manager, and 1-click multi-account switching. 100% Free, No Ads, Zero Tracking, Local-First." />
+  <meta property="og:title" content="HavenAgent — AI Coding Studio & Native Linux for Android" />
+  <meta property="og:description" content="4 real CLI AI agents + Muse AI, native Linux terminal (no root, no proot), SFTP file manager, and code editor on Android. 100% Free · No Ads · Zero Tracking." />
+  <meta property="og:image" content="https://havencraftbd.github.io/havenagent-assets/assets/screenshots/chat.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="HavenAgent Home">
+        <img class="brand-icon" src="assets/icon.svg" alt="HavenAgent logo" width="34" height="34" />
+        <span>HavenAgent</span>
+        <span class="brand-tag" data-version>v1.2.3</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#agents">AI Agents</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#security">Security</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/havencraftbd/havenagent-assets/wiki" target="_blank" rel="noopener">Wiki Docs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-download-btn" class="btn btn-primary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/latest">Download APK</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">100% Free · No Ads · Zero Tracking · Local-First</span>
+          <h1>AI coding studio &amp; native Linux — built for Android.</h1>
+          <p class="hero-lead">
+            Run official <strong>Antigravity</strong>, <strong>Codex</strong>, <strong>OpenCode</strong>, and <strong>DeepSeek Harness</strong> CLIs alongside a full native Linux terminal (no root, no proot), touch-friendly IDE, SFTP file manager, and <strong>Muse AI</strong>.
+          </p>
+
+          <div class="hero-cta-row">
+            <a id="hero-download-arm64" class="btn btn-primary" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.3/HavenAgent-v1.2.3.apk">
+              <span>Download APK (<span data-version>v1.2.3</span>)</span>
+            </a>
+            <a id="hero-obtainium-btn" class="btn btn-secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets">
+              Add to Obtainium
+            </a>
+          </div>
+
+          <div class="hero-sub-links">
+            <span id="arm64-size">ARM64 · 18.7 MB</span>
+            <span>·</span>
+            <a id="download-x86" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.3/HavenAgent-v1.2.3-x86_64.apk">x86_64 APK</a>
+            <span>·</span>
+            <a id="download-sha256" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.3/SHA256SUMS.txt">SHA256SUMS.txt</a>
+            <span>·</span>
+            <a href="https://github.com/havencraftbd/havenagent-assets/releases" target="_blank" rel="noopener">All Releases</a>
+          </div>
+
+          <div class="trust-strip">
+            <a class="trust-item trust-item-clean" href="https://www.virustotal.com/gui/file/4b55a879b6b866c8f40ac22163d7ecfbc88e094ff5b385b5173b8e5a341c6530" target="_blank" rel="noopener">
+              ✓ VirusTotal 0/57 Clean
+            </a>
+            <span class="trust-item">Android 7.0+ (No Root)</span>
+            <span class="trust-item">Package: <code>ai.havenag</code></span>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img id="hero-phone-img" src="assets/screenshots/chat.png" alt="Clean AI Chat & Live Metrics" />
+            </div>
+          </div>
+          <div class="stage-tabs" role="tablist" aria-label="App screen previews">
+            <button class="stage-tab is-active" type="button" data-src="assets/screenshots/chat.png" data-caption="Clean AI Chat & Live Metrics">Chat</button>
+            <button class="stage-tab" type="button" data-src="assets/screenshots/agent-switch.png" data-caption="Mid-Chat Multi-Agent Switcher">Agents</button>
+            <button class="stage-tab" type="button" data-src="assets/screenshots/ide-terminal.png" data-caption="Built-in Code Editor & Native Linux Terminal">IDE &amp; Term</button>
+            <button class="stage-tab" type="button" data-src="assets/screenshots/page-overview.png" data-caption="Quick-Switcher Across All 8 Tabs">Switcher</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Agents -->
+    <section class="section" id="agents">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Official CLIs + Native Streaming UI</span>
+          <h2>Four real AI coding agents + Muse AI Workspace</h2>
+          <p>Switch agents mid-chat without losing context, and swap between saved accounts in a single tap.</p>
+        </div>
+
+        <div class="agents-grid">
+          <article class="card">
+            <div class="card-meta">
+              <h3>Antigravity</h3>
+              <span class="mono-tag">agy CLI</span>
+            </div>
+            <p>Google's official CLI with 1-click Saved Accounts switching, live quota tracking, security presets, voice calls, and cloud agents.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <h3>Codex</h3>
+              <span class="mono-tag">codex CLI</span>
+            </div>
+            <p>OpenAI's Codex CLI with 1-click Saved Accounts (auto-synced rotating OAuth tokens to prevent login errors), ChatGPT login, custom providers, and <code>/review</code>.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <h3>OpenCode</h3>
+              <span class="mono-tag">200+ providers</span>
+            </div>
+            <p>Multi-provider coding agent supporting OpenRouter, local Ollama / LM Studio models, and free model tiers out of the box.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <h3>DeepSeek Harness</h3>
+              <span class="mono-tag">dsh CLI</span>
+            </div>
+            <p>24 built-in providers plus custom OpenAI, Anthropic, or Gemini-compatible API endpoints with full tool execution.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <h3>Muse AI Workspace</h3>
+              <span class="mono-tag">Multi-account</span>
+            </div>
+            <p>Dedicated Muse AI tab with isolated multi-account switching, pinned accounts, and background completion notifications.</p>
+          </article>
+
+          <article class="card card-highlight">
+            <div class="card-meta">
+              <h3>1-Click Saved Accounts</h3>
+              <span class="mono-tag">Zero re-login</span>
+            </div>
+            <p>Keep multiple accounts saved locally with <code>0600</code> permissions for Antigravity, Codex, and Muse AI — switch instantly from Settings or the Drawer popup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Complete Mobile Dev Environment</span>
+          <h2>Everything connected in one cohesive workspace</h2>
+          <p>Jump between Chat, Files, IDE, Terminal, Browser, Notes, Run, and Muse AI in one tap without losing your place.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-block">
+            <h3>Modern File Manager, SFTP &amp; Send-to-AI</h3>
+            <ul class="feature-list">
+              <li><strong>Files Home Dashboard:</strong> Storage overview, category filter chips, SFTP servers, and Trash in one place.</li>
+              <li><strong>Rich Thumbnails &amp; Views:</strong> List, Compact, and Grid views with local previews for Videos, PDFs, and APK icons.</li>
+              <li><strong>Send Files &amp; Folders to AI Chat:</strong> Select local or remote SFTP files/folders and send them straight into your active agent chat.</li>
+              <li><strong>Safe Trash (Recycle Bin):</strong> Move local deletes to Trash with one-tap Restore and Empty Trash.</li>
+            </ul>
+          </div>
+
+          <div class="feature-block">
+            <h3>Native Linux Terminal &amp; Touch-Friendly IDE</h3>
+            <ul class="feature-list">
+              <li><strong>Full Linux (No Root, No proot):</strong> Native Termux <code>pkg</code> ecosystem with Python, Node.js, Git, Go, and multi-session tabs.</li>
+              <li><strong>Clean Edge Clearance:</strong> Output stays cleanly below the status bar with a draggable session pill and customizable extra keys.</li>
+              <li><strong>Multi-Tab Code Editor:</strong> Syntax highlighting, unified diff viewer, Git staging/commit/push, and GitHub CLI sign-in.</li>
+              <li><strong>Built-in Browser &amp; DevTools:</strong> Live <code>localhost</code> previews with Eruda DevTools right inside the app.</li>
+            </ul>
+          </div>
+
+          <div class="feature-block">
+            <h3>Universal Quick-Switcher &amp; Smart Background</h3>
+            <ul class="feature-list">
+              <li><strong>Top-Bar Quick-Switcher (⊞):</strong> Built into every screen's header so you switch tabs in 1 tap without losing your folder or session.</li>
+              <li><strong>Optional Floating Pill:</strong> Prefer a draggable floating switcher? Enable it anytime in Settings.</li>
+              <li><strong>On-Demand Background Service:</strong> Notification runs only while active tasks or sessions need it — stays quiet when idle.</li>
+              <li><strong>Checkpoints &amp; Rollback:</strong> Automatic project snapshots before every prompt for one-tap undo.</li>
+            </ul>
+          </div>
+
+          <div class="feature-block">
+            <h3>Work Anywhere — Phone, PC, or VPS</h3>
+            <ul class="feature-list">
+              <li><strong>Remote PC &amp; VPS Mode:</strong> Host the lightweight Go bridge over SSH tunnels so heavy builds keep running while your phone sleeps.</li>
+              <li><strong>Built-in MCP Servers &amp; Skills:</strong> Expose browser, terminal, files, notes, and Wireless ADB tools to agents with one toggle.</li>
+              <li><strong>Jarvis Voice Control:</strong> Dictate prompts or control hands-free tasks by voice.</li>
+              <li><strong>Built-in Auto-Updater:</strong> Seamless in-place updates preserving all chats, projects, and Linux packages.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Inside the App</span>
+          <h2>Designed for real touch ergonomics</h2>
+          <p>Tap any screenshot to inspect it full-size.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card">
+            <img src="assets/screenshots/chat.png" alt="Clean AI Chat & Live Metrics" loading="lazy" />
+            <figcaption>Clean AI Chat &amp; Live Metrics</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/agent-switch.png" alt="Mid-Chat Multi-Agent Switcher" loading="lazy" />
+            <figcaption>Mid-Chat Agent Switcher</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/ide-terminal.png" alt="Built-in Code Editor & Linux Terminal" loading="lazy" />
+            <figcaption>Code Editor &amp; Linux Terminal</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/page-overview.png" alt="Quick-Switcher Overview" loading="lazy" />
+            <figcaption>Quick-Switcher Overview</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Privacy -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Transparent &amp; Verifiable</span>
+          <h2>100% Free · No Ads · Zero Tracking · Local-First</h2>
+          <p>Your code, chats, and credentials never touch a Haven Team server. Verify every release independently before installing.</p>
+        </div>
+
+        <div class="security-grid">
+          <div class="vt-card">
+            <div class="vt-score-row">
+              <div class="vt-ring">0/57</div>
+              <div>
+                <h3 class="vt-title">VirusTotal Verified Clean</h3>
+                <p class="vt-sub">No security vendors flagged <code>HavenAgent-v1.2.3.apk</code>.</p>
+              </div>
+            </div>
+            <p style="margin:0 0 1rem;font-size:0.89rem;color:var(--text-secondary);">
+              Zero ad SDKs, zero Firebase Analytics, and zero telemetry — verifiable with <strong>VirusTotal</strong>, <strong>Exodus Privacy</strong>, or <strong>App Manager</strong>. Signed consistently with <code>CN=HavenAgent, O=Haven Team, C=BD</code>.
+            </p>
+            <a class="btn btn-secondary btn-sm" href="https://www.virustotal.com/gui/file/4b55a879b6b866c8f40ac22163d7ecfbc88e094ff5b385b5173b8e5a341c6530" target="_blank" rel="noopener">
+              Inspect VirusTotal Report ↗
+            </a>
+
+            <div class="hash-box">
+              <div class="hash-box-head">
+                <span>Verify with SHA256SUMS.txt</span>
+                <button id="copy-sha-btn" class="copy-btn" type="button">Copy</button>
+              </div>
+              <code>sha256sum -c SHA256SUMS.txt</code>
+            </div>
+          </div>
+
+          <div class="accordion-list">
+            <details class="accordion" open>
+              <summary>Permissions Explained (Every Sensitive Permission Is Optional)</summary>
+              <div class="acc-body">
+                <table class="perm-table">
+                  <thead>
+                    <tr><th>Permission</th><th>Why It's Requested</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Internet</strong></td><td>Connect directly to your chosen AI providers, GitHub, SFTP servers, and Termux mirrors.</td></tr>
+                    <tr><td><strong>Storage / All Files</strong></td><td>Optional — browse, edit, and attach phone files/folders in Files &amp; IDE.</td></tr>
+                    <tr><td><strong>Notifications</strong></td><td>Optional — active background task status and completion alerts.</td></tr>
+                    <tr><td><strong>Microphone / Camera</strong></td><td>Optional — voice dictation, Jarvis voice control, or photo attachments when invoked.</td></tr>
+                    <tr><td><strong>Overlay / Install APK</strong></td><td>Optional — Floating Chat Bubble and one-tap built-in updater.</td></tr>
+                    <tr><td><strong>Battery Unrestricted</strong></td><td>Recommended — keeps long Linux builds and AI agent runs alive.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+
+            <details class="accordion">
+              <summary>Why does Google Play Protect show a notice on install?</summary>
+              <div class="acc-body">
+                HavenAgent targets Android 9 (<code>targetSdk 28</code>) — the exact same approach used by official <strong>Termux</strong> — so Android allows running native Linux binaries (<code>bash</code>, <code>git</code>, <code>python</code>, <code>node</code>, AI CLIs) locally without root. If prompted, tap <strong>More details → Install anyway</strong>.
+              </div>
+            </details>
+
+            <details class="accordion">
+              <summary>Android 12–15 Phantom Process Killer (signal 9 fix)</summary>
+              <div class="acc-body">
+                Enable <strong>Developer Options → Disable child process restrictions</strong> (Android 14+), or run once via ADB on Android 12–13. Full step-by-step instructions are in the <a href="https://github.com/havencraftbd/havenagent-assets/wiki/Terminal-and-Troubleshooting" target="_blank" rel="noopener" style="color:var(--gold);">Troubleshooting Wiki</a>.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Distribution Channels -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Official Distribution</span>
+          <h2>Download &amp; stay updated automatically</h2>
+          <p>Installs side-by-side with Termux (<code>ai.havenag</code>). Updates preserve all chats, projects, and Linux packages.</p>
+        </div>
+
+        <div class="channels-grid">
+          <div class="channel-card">
+            <div>
+              <div class="channel-top">
+                <h3 style="margin:0;font-size:1rem;">GitHub Releases</h3>
+                <span class="status-pill status-live">Official Primary</span>
+              </div>
+              <p style="margin:0.5rem 0 0;font-size:0.88rem;color:var(--text-secondary);">Direct ARM64 &amp; x86_64 APKs with <code>SHA256SUMS.txt</code> on every release.</p>
+            </div>
+            <a class="btn btn-primary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/latest" target="_blank" rel="noopener">Open Latest Release</a>
+          </div>
+
+          <div class="channel-card">
+            <div>
+              <div class="channel-top">
+                <h3 style="margin:0;font-size:1rem;">Obtainium</h3>
+                <span class="status-pill status-live">1-Tap Auto-Update</span>
+              </div>
+              <p style="margin:0.5rem 0 0;font-size:0.88rem;color:var(--text-secondary);">Track GitHub Releases directly on your Android phone with automatic update alerts.</p>
+            </div>
+            <a class="btn btn-secondary btn-sm" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets">Add to Obtainium</a>
+          </div>
+
+          <div class="channel-card">
+            <div>
+              <div class="channel-top">
+                <h3 style="margin:0;font-size:1rem;">Uptodown · APKPure · APKMirror</h3>
+                <span class="status-pill status-soon">Listing Soon</span>
+              </div>
+              <p style="margin:0.5rem 0 0;font-size:0.88rem;color:var(--text-secondary);">Independent APK mirrors with automated antivirus scanning — direct store links coming soon.</p>
+            </div>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/wiki/Installation-and-Setup" target="_blank" rel="noopener">Read Install Guide</a>
+          </div>
+        </div>
+
+        <div class="release-notes-box">
+          <div class="release-notes-head">
+            <h3>What's New in <span data-version>v1.2.3</span></h3>
+            <a href="https://github.com/havencraftbd/havenagent-assets/releases" target="_blank" rel="noopener" style="font-size:0.84rem;color:var(--gold);">Full release history ↗</a>
+          </div>
+          <ul id="release-notes-list" class="release-notes-list">
+            <li>Codex 1-Click Saved Accounts switcher with automatic rotating OAuth refresh-token syncing &amp; clean server restart.</li>
+            <li>Fixed Terminal status bar overlap so code output stays cleanly below your phone notification bar.</li>
+            <li>Universal Quick-Switcher button across all 8 tabs (Chat, Files, IDE, Terminal, Browser, Notes, Run, Muse AI).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text);">HavenAgent</strong> by Haven Team · Independent freeware (not affiliated with Google, OpenAI, OpenCode, or DeepSeek).
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/havencraftbd/havenagent-assets/releases/latest" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/havencraftbd/havenagent-assets/wiki" target="_blank" rel="noopener">Wiki</a>
+        <a href="https://github.com/havencraftbd/havenagent-assets/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+        <a href="https://github.com/havencraftbd/havenagent-assets/issues/new?template=bug_report.md" target="_blank" rel="noopener">Report a Bug</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screenshot Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
