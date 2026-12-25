@@ -89,7 +89,7 @@ All official **HavenAgent** APKs and Linux runtime packages are published right 
 ### Official Distribution Channels
 - **GitHub Releases (Official Primary):** [havencraftbd/havenagent-assets/releases](https://github.com/havencraftbd/havenagent-assets/releases/latest)
 - **Obtainium (1-Tap Auto-Updates):** [Add HavenAgent to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets)
-- **Official Website (GitHub Pages):** [havencraftbd.github.io/havenagent-assets](https://havencraftbd.github.io/havenagent-assets/) *(launching soon)*
+- **Official Website (GitHub Pages):** [havencraftbd.github.io/havenagent-assets](https://havencraftbd.github.io/havenagent-assets/)
 - **Uptodown / APKPure / APKMirror:** Independent third-party APK mirrors with automated antivirus scanning *(direct store links will be added as listings go live)*
 
 > **Package ID:** `ai.havenag` — installs cleanly side-by-side with Termux and other terminal apps without any conflict.
