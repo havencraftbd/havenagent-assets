@@ -22,6 +22,7 @@
 
 [![GitHub Releases](https://img.shields.io/badge/GitHub%20Releases-Latest%20APK-F7B724?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
 [![Get it on Obtainium](https://img.shields.io/badge/Obtainium-Auto%20Updates-6C47FF?style=for-the-badge&logo=android&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets)
+[![Wiki & Docs](https://img.shields.io/badge/Wiki-Full%20Docs-10B981?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/wiki)
 [![Official Website](https://img.shields.io/badge/Website-GitHub%20Pages-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://havencraftbd.github.io/havenagent-assets/)
 
 [![Uptodown](https://img.shields.io/badge/Uptodown-Coming%20Soon-00AAD5?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
@@ -31,6 +32,7 @@
 
 <br />
 
+[Wiki Docs](https://github.com/havencraftbd/havenagent-assets/wiki) •
 [Screenshots](#-screenshots) •
 [Download](#-download) •
 [AI Agents](#-four-real-ai-coding-agents--muse-ai) •
@@ -153,7 +155,7 @@ HavenAgent is **`100% Free · No Ads · Zero Tracking · Local-First`**:
 
 - **Zero Ads & Zero Trackers:** No ad networks, no Firebase Analytics, no Facebook SDK, and no telemetry — you can independently inspect the APK using **Exodus Privacy** or **App Manager** (`0 Trackers`).
 - **No Middleman Server:** Your files, API keys, chats, and OAuth tokens stay strictly on your device (or your own VPS/PC in Remote mode). HavenAgent connects directly from your phone to the AI providers you sign in to.
-- **VirusTotal Verification:** Every release APK can be verified independently on [**VirusTotal**](https://www.virustotal.com/) by uploading the APK or searching its SHA-256 hash from `SHA256SUMS.txt` (`https://www.virustotal.com/gui/file/<SHA256>`).
+- **VirusTotal Verification:** Check the [`v1.2.3` VirusTotal Scan Report](https://www.virustotal.com/gui/url/a4ef0d685cd2abab68a9ecc680a03169980286665929d57965332d1d87c8643a), or upload any release APK directly to [**VirusTotal**](https://www.virustotal.com/) / look up its SHA-256 hash from `SHA256SUMS.txt` (`https://www.virustotal.com/gui/file/<SHA256>`).
 - **Consistent Signing Key & SHA-256 Checksums:** Every official release from `v1.0.0` onward is signed with the same Haven Team release key and includes `SHA256SUMS.txt` so you can verify your downloaded APK before installing:
 
 ```bash
