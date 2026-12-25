@@ -14,18 +14,29 @@
 
 <br /><br />
 
-**A complete AI coding studio, Linux terminal, code editor, and smart automation workspace — built natively for Android.**
+**A complete AI coding studio, native Linux terminal, code editor, SFTP file manager, and smart automation workspace — built natively for Android.**
 
-[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-F7B724?style=for-the-badge&logo=android&logoColor=111111)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
-[![Linux Runtime](https://img.shields.io/badge/Runtime-rootfs--v2-0B6DA8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/tag/rootfs-v2)
-[![Early Preview](https://img.shields.io/badge/Status-Early%20Preview-2CD4C6?style=for-the-badge)](https://github.com/havencraftbd/havenagent-assets/releases)
+**`100% Free · No Ads · Zero Tracking · Local-First`**
+
+<br />
+
+[![GitHub Releases](https://img.shields.io/badge/GitHub%20Releases-Latest%20APK-F7B724?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
+[![Get it on Obtainium](https://img.shields.io/badge/Obtainium-Auto%20Updates-6C47FF?style=for-the-badge&logo=android&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets)
+[![Official Website](https://img.shields.io/badge/Website-GitHub%20Pages-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://havencraftbd.github.io/havenagent-assets/)
+
+[![Uptodown](https://img.shields.io/badge/Uptodown-Coming%20Soon-00AAD5?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
+[![APKPure](https://img.shields.io/badge/APKPure-Coming%20Soon-24CD77?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
+[![APKMirror](https://img.shields.io/badge/APKMirror-Coming%20Soon-FF8B14?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
+[![Linux Runtime](https://img.shields.io/badge/Runtime-rootfs--v2-0B6DA8?style=flat-square&logo=linux&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/tag/rootfs-v2)
 
 <br />
 
 [Screenshots](#-screenshots) •
 [Download](#-download) •
-[AI Agents](#-four-real-ai-coding-agents) •
+[AI Agents](#-four-real-ai-coding-agents--muse-ai) •
 [Features](#-core-features) •
+[Security & Privacy](#-security-privacy--verification) •
+[Permissions](#-permissions-explained) •
 [Install Guide](#-quick-installation) •
 [Troubleshooting](#-android-12-phantom-process-killer) •
 [Report a Bug](https://github.com/havencraftbd/havenagent-assets/issues/new?template=bug_report.md)
@@ -69,14 +80,81 @@ All official **HavenAgent** APKs and Linux runtime packages are published right 
 | :--- | :--- | :--- |
 | **`HavenAgent-vX.X.X.apk`** | **ARM64 / ARMv7** | Standard Android phones & tablets *(most users)* |
 | **`HavenAgent-vX.X.X-x86_64.apk`** | **x86_64** | Android emulators & Intel/AMD Chromebooks |
-| **`SHA256SUMS.txt`** | **Verification** | SHA-256 checksums for verifying APK integrity *(included starting after `v1.0.3`)* |
+| **`SHA256SUMS.txt`** | **Verification** | SHA-256 checksums for verifying APK integrity on every release |
 | **`havenagent-rootfs-arm64.zip`** | **ARM64** | Full built-in Linux environment *(downloaded automatically inside the app from [`rootfs-v2`](https://github.com/havencraftbd/havenagent-assets/releases/tag/rootfs-v2))* |
+
+### Official Distribution Channels
+- **GitHub Releases (Official Primary):** [havencraftbd/havenagent-assets/releases](https://github.com/havencraftbd/havenagent-assets/releases/latest)
+- **Obtainium (1-Tap Auto-Updates):** [Add HavenAgent to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets)
+- **Official Website (GitHub Pages):** [havencraftbd.github.io/havenagent-assets](https://havencraftbd.github.io/havenagent-assets/) *(launching soon)*
+- **Uptodown / APKPure / APKMirror:** Independent third-party APK mirrors with automated antivirus scanning *(direct store links will be added as listings go live)*
 
 > **Package ID:** `ai.havenag` — installs cleanly side-by-side with Termux and other terminal apps without any conflict.
 
-### 🔐 Verify Download Integrity (SHA-256)
+---
 
-Each new release includes a `SHA256SUMS.txt` file. You can verify your downloaded APK before installing:
+## 🤖 Four Real AI Coding Agents + Muse AI
+
+HavenAgent runs the **official CLIs** inside its native on-device Linux environment and renders their structured streams as a clean, touch-friendly chat with diff cards, tool approvals, subagents, live progress, and **seamless mid-chat agent switching**.
+
+| Agent | Highlights |
+| :--- | :--- |
+| **Antigravity** | Google's `agy` CLI with **1-click Saved Accounts switching**, live quota tracking, security presets, voice calls, and cloud agents. |
+| **Codex** | OpenAI's `codex` CLI with **1-click Saved Accounts switching** (automatic rotating OAuth refresh-token sync & clean server restart to prevent login errors), ChatGPT login, custom providers, plan mode, `/review`, and message queueing. |
+| **OpenCode** | Multi-provider coding agent supporting 200+ providers, Ollama/LM Studio, and free models. |
+| **DeepSeek Harness** | DeepSeek's `dsh` with 24 built-in providers plus custom OpenAI, Anthropic, or Gemini endpoints. |
+| **Muse AI Workspace** | Dedicated **Muse AI** tab with isolated **multi-account switching**, pinned accounts, and background task completion notifications. |
+
+---
+
+## ✨ Core Features
+
+### 💬 Smart Multi-Agent Chat & Voice Control
+- **Mid-Chat Agent Switching:** Switch between Antigravity, OpenCode, Codex, and DeepSeek Harness right inside the model picker popup while preserving your conversation context as one unified chat.
+- **1-Click Multi-Account Switcher:** Keep multiple accounts signed in and switch in one tap for **Antigravity**, **Codex**, and **Muse AI** — directly from Settings or the Drawer's quick Accounts popup.
+- **Structured Agent Chat:** Live streaming responses, collapsible tool cards with syntax-highlighted diffs, interactive approvals, plan mode, image/file/folder attachments, and custom slash commands.
+- **Jarvis Hands-Free Assistant:** Control the app by voice, assign long-running background tasks, and listen to progress.
+- **Shared Memory & Checkpoints:** Define persistent memory shared across your coding agents, with automatic project snapshots before every prompt so you can undo agent edits in one tap.
+
+### 📁 Modern File Manager, SFTP & Send-to-AI
+- **Files Home Dashboard:** Clean home view with storage overview, category filter chips, SFTP servers, and Trash at a glance.
+- **Flexible Views & Rich Thumbnails:** Switch between **List**, **Compact**, and **Grid** views with off-main-thread previews for local **Videos** (with play badge), **PDF** first pages, and **APK** app icons.
+- **Send Files & Folders to AI Chat:** Select any local or SFTP files/folders right inside the File Manager and send them straight into your active AI Agent chat.
+- **Safe Trash (Recycle Bin):** Local deletes offer **Move to Trash** with one-tap **Restore**, permanent delete, and **Empty Trash**.
+- **Built-in SFTP Client:** Browse, edit, upload, and manage remote Linux/VPS servers alongside phone & Termux storage.
+
+### 🧭 Universal Quick-Switcher & Seamless Navigation
+- **Top-Bar Quick-Switcher (`⊞`) on Every Screen:** Jump between **Chat, Files, IDE, Terminal, Browser, Notes, Run, and Muse AI** in one tap via the compact bottom sheet — without losing your current folder, SFTP path, open file, or terminal session.
+- **Optional Floating Switcher Pill:** Prefer a floating drag-anywhere switcher? Toggle it anytime in **Settings**.
+
+### 🛠️ Full On-Device Development Environment
+- **Native Linux Terminal (No Root, No proot):** Termux package ecosystem (`pkg`), Python, Node.js, Git, Go, and built-in `termux-*` commands running at native speed — with clean status bar clearance (output never overlaps notification icons), draggable session pill, and customizable extra keys.
+- **Touch-Friendly Code Editor (IDE):** Multi-tab editor with syntax highlighting, unified diff viewer, Git staging/commit/pull/push, and GitHub CLI sign-in.
+- **Built-in Web Browser & Preview:** Live local preview, built-in DevTools (Eruda), and agent-driven browser automation.
+- **Notes & Run Panel:** Persistent notes, interactive to-do checklists, and one-tap project command runner.
+
+### 🔌 Extensibility, MCP & Remote Workflows
+- **Built-in MCP Servers:** Give agents instant access to the browser, terminal, files, notes, themes, and phone tools.
+- **Custom Plugins & Skills:** Install extensions, MCP tools, and agent skills from ZIP packages or GitHub repositories with permission previews.
+- **Android Automation & Wireless ADB:** Pair Wireless Debugging directly from the app to let AI agents inspect screens and run tests.
+- **Work Anywhere — Phone, PC, or VPS:** Drive agents running on your computer right from your phone, or host the HavenAgent Go bridge on your own VPS over SSH tunnels.
+
+### 🎨 Personalization, Smart Notifications & In-App Updates
+- **Themes & Layout:** Light, dark, and custom themes, custom chat wallpapers, and home screen widgets.
+- **Smart On-Demand Background Service:** Background notification runs only while active tasks or sessions need it — stays quiet when idle.
+- **Built-in Auto Updater:** Automatic update checks with one-tap download/install, accidental-dismiss protection, and manual **Check for Updates** in Settings → About.
+- **Backups & Data Protection:** Export/restore your Linux environment, projects, and chats, plus built-in uninstall safeguards.
+
+---
+
+## 🔐 Security, Privacy & Verification
+
+HavenAgent is **`100% Free · No Ads · Zero Tracking · Local-First`**:
+
+- **Zero Ads & Zero Trackers:** No ad networks, no Firebase Analytics, no Facebook SDK, and no telemetry — you can independently inspect the APK using **Exodus Privacy** or **App Manager** (`0 Trackers`).
+- **No Middleman Server:** Your files, API keys, chats, and OAuth tokens stay strictly on your device (or your own VPS/PC in Remote mode). HavenAgent connects directly from your phone to the AI providers you sign in to.
+- **VirusTotal Verification:** Every release APK can be verified independently on [**VirusTotal**](https://www.virustotal.com/) by uploading the APK or searching its SHA-256 hash from `SHA256SUMS.txt` (`https://www.virustotal.com/gui/file/<SHA256>`).
+- **Consistent Signing Key & SHA-256 Checksums:** Every official release from `v1.0.0` onward is signed with the same Haven Team release key and includes `SHA256SUMS.txt` so you can verify your downloaded APK before installing:
 
 ```bash
 # Linux / macOS / Termux
@@ -86,51 +164,18 @@ sha256sum -c SHA256SUMS.txt
 Get-FileHash HavenAgent-vX.X.X.apk -Algorithm SHA256
 ```
 
----
+### 🛡️ Permissions Explained
+Every sensitive permission in HavenAgent is **optional** and requested only when you use the feature that needs it:
 
-## 🤖 Four Real AI Coding Agents
-
-HavenAgent runs the **official CLIs** inside its native on-device Linux environment and renders their structured streams as a clean, touch-friendly chat with diff cards, tool approvals, subagents, live progress, and **seamless mid-chat agent switching**.
-
-| Agent | Highlights |
-| :--- | :--- |
-| **Antigravity** | Google's `agy` CLI with live quota tracking, security presets, voice calls, and cloud agents. |
-| **OpenCode** | Open-source multi-provider agent supporting 200+ providers, Ollama/LM Studio, and free models. |
-| **Codex** | OpenAI's `codex` CLI with ChatGPT login, plan mode, `/review`, and message queueing. |
-| **DeepSeek Harness** | DeepSeek's `dsh` with 24 built-in providers plus custom OpenAI, Anthropic, or Gemini endpoints. |
-
----
-
-## ✨ Core Features
-
-### 💬 Smart Chat & Jarvis Voice Control
-- **Mid-Chat Agent Switching:** Switch between Antigravity, OpenCode, Codex, and DeepSeek Harness right inside the model picker popup while preserving your conversation context as one unified chat.
-- **Structured Agent Chat:** Live streaming responses, collapsible tool cards with syntax-highlighted diffs, interactive approvals, plan mode, image/file attachments, and custom slash commands.
-- **Jarvis Hands-Free Assistant:** Control the app by voice, assign background tasks, and listen to progress.
-- **Shared Memory & Global Context:** Define standing instructions and persistent memory shared across your coding agents.
-- **Checkpoints & Rollback:** Automatic project snapshots before every prompt so you can undo agent edits in one tap.
-
-### 🛠️ Full On-Device Development Environment
-- **Native Linux Terminal (No Root, No proot):** Termux package ecosystem (`pkg`), Python, Node.js, Git, Go, and built-in `termux-*` commands running at native speed.
-- **Touch-Friendly Code Editor:** Multi-tab editor with syntax highlighting, unified diff viewer, Git staging/commit/pull/push, and GitHub CLI sign-in.
-- **Built-in Web Browser & Preview:** Live local preview, built-in DevTools (Eruda), and agent-driven browser automation.
-- **Files & Notes:** Integrated file explorer, archive tools, persistent notes, and interactive to-do checklists.
-
-### 🔌 Extensibility, MCP & Automation
-- **Built-in MCP Servers:** Give agents instant access to the browser, terminal, files, notes, themes, and phone tools.
-- **Custom Plugins & Skills:** Install extensions, MCP tools, and agent skills from ZIP packages or GitHub repositories with permission previews.
-- **Android Automation & Wireless ADB:** Pair Wireless Debugging directly from the app to let AI agents inspect screens and run tests.
-- **Reverse Engineering (REA):** Optional modular toolkit for APK inspection and binary analysis.
-
-### 🌐 Work Anywhere — Phone, PC, or VPS
-- **Connect to PC:** Drive agents running on your computer right from your phone with synced chat history.
-- **Remote Server Mode:** Host the HavenAgent Go bridge on your own VPS over SSH tunnels so heavy tasks keep running while your phone sleeps.
-
-### 🎨 Personalization & In-App Updates
-- **Themes & Layout:** Light, dark, and custom themes, clean top-bar page overview switcher (or optional floating pill in Settings), and home screen widgets.
-- **Built-in Auto Updater:** Automatic update checks with one-tap download/install, a 24-hour snooze when dismissed, and manual **Check for Updates** in Settings → About.
-- **Backups & Data Protection:** Export/restore your Linux environment, projects, and chats, plus built-in uninstall safeguards.
-- **Zero Analytics:** No ads, no analytics SDKs, and no telemetry.
+| Permission | Required? | Why HavenAgent Requests It |
+| :--- | :--- | :--- |
+| **Internet (`INTERNET`)** | Required | Connect directly to the AI providers you choose, GitHub, SFTP servers, and Termux package mirrors. |
+| **Storage / All Files** | Optional | Browse, edit, zip/unzip, and send files or folders from Phone Storage to AI Chat via the File Manager and IDE. |
+| **Notifications (`POST_NOTIFICATIONS`)** | Optional | Show active background task status while agents/terminal run and notify you when long tasks finish. |
+| **Microphone (`RECORD_AUDIO`)** | Optional | Voice dictation and Jarvis hands-free voice commands (active only when you tap the mic). |
+| **Install Unknown Apps** | Optional | Lets HavenAgent's built-in updater install newer official releases directly with one tap. |
+| **Battery Unrestricted** | Recommended | Prevents Android from stopping active Linux builds or long AI coding runs in the background. |
+| **Wireless Debugging (ADB)** | Optional | Only used if you explicitly pair Wireless ADB for Android UI automation/testing. |
 
 ---
 
@@ -181,22 +226,22 @@ Almost all modern Android phones use <b>ARM64</b> — download the standard <cod
 <details>
 <summary><b>Can I update HavenAgent without losing my data?</b></summary>
 <br />
-Yes! All official releases from <code>v1.0.0</code> onward are signed with the same Haven Team release key, so installing a newer APK (or using the built-in updater) updates in place while keeping your chats, projects, and Linux environment intact.
+Yes! All official releases from <code>v1.0.0</code> onward are signed with the same Haven Team release key, so installing a newer APK (or using the built-in updater / Obtainium) updates in place while keeping your chats, projects, and Linux environment intact.
 </details>
 
 <details>
 <summary><b>Does HavenAgent collect any personal data or API keys?</b></summary>
 <br />
-No. HavenAgent has zero analytics or telemetry SDKs. Your credentials, API keys, and files stay strictly on your device (or your own server in Remote mode).
+No. HavenAgent is 100% free, ad-free, zero-tracking, and local-first. Your credentials, API keys, and files stay strictly on your device (or your own server in Remote mode).
 </details>
 
 ---
 
-## ⚖️ Preview Status, Disclaimer & License
+## ⚖️ Disclaimer & License
 
-**HavenAgent** is currently in **Early Preview** (active development by **Haven Team**) while core features are being stabilized. It builds upon open-source GPL-3.0 components (including Termux libraries). The full application source repository is being prepared for public release once v1.x stabilizes (corresponding source is available upon request under [`LICENSE`](LICENSE)).
+**HavenAgent** is an independent project maintained by **Haven Team**. It is not affiliated with, endorsed by, or sponsored by Google, OpenAI, OpenCode, DeepSeek, or any other AI provider. All product names and trademarks belong to their respective owners.
 
-HavenAgent is an independent project and is not affiliated with, endorsed by, or sponsored by Google, OpenAI, OpenCode, DeepSeek, or any other AI provider. All product names and trademarks belong to their respective owners.
+Built with open-source components including Termux libraries under [`LICENSE`](LICENSE).
 
 <div align="center">
   <sub>Made with ❤️ by <strong>Haven Team</strong></sub>
