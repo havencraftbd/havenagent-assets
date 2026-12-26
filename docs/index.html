@@ -21,7 +21,7 @@
       <a class="brand" href="#top" aria-label="HavenAgent Home">
         <img class="brand-icon" src="assets/icon.svg" alt="HavenAgent logo" width="34" height="34" />
         <span>HavenAgent</span>
-        <span class="brand-tag" data-version>v1.2.3</span>
+        <span class="brand-tag" data-version>v1.2.5</span>
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
@@ -52,8 +52,8 @@
           </p>
 
           <div class="hero-cta-row">
-            <a id="hero-download-arm64" class="btn btn-primary" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.3/HavenAgent-v1.2.3.apk">
-              <span>Download APK (<span data-version>v1.2.3</span>)</span>
+            <a id="hero-download-arm64" class="btn btn-primary" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5.apk">
+              <span>Download APK (<span data-version>v1.2.5</span>)</span>
             </a>
             <a id="hero-obtainium-btn" class="btn btn-secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets">
               Add to Obtainium
@@ -63,9 +63,11 @@
           <div class="hero-sub-links">
             <span id="arm64-size">ARM64 · 18.7 MB</span>
             <span>·</span>
-            <a id="download-x86" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.3/HavenAgent-v1.2.3-x86_64.apk">x86_64 APK</a>
+            <a id="download-x86" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5-x86_64.apk">x86_64 APK</a>
             <span>·</span>
-            <a id="download-sha256" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.3/SHA256SUMS.txt">SHA256SUMS.txt</a>
+            <a id="download-rootfs-hero" href="https://github.com/havencraftbd/havenagent-assets/releases/download/rootfs-v2/havenagent-rootfs-arm64.zip">Linux Runtime (rootfs-v2)</a>
+            <span>·</span>
+            <a id="download-sha256" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/SHA256SUMS.txt">SHA256SUMS.txt</a>
             <span>·</span>
             <a href="https://github.com/havencraftbd/havenagent-assets/releases" target="_blank" rel="noopener">All Releases</a>
           </div>
@@ -355,15 +357,78 @@
           </div>
         </div>
 
+        <div class="files-card" id="official-files">
+          <div class="files-card-head">
+            <h3>Official Files &amp; Linux Runtime</h3>
+            <span class="files-card-sub">Direct downloads from <code>havencraftbd/havenagent-assets</code></span>
+          </div>
+
+          <div class="file-row">
+            <div class="file-info">
+              <div class="file-title-line">
+                <span id="file-arm64-name" class="file-name">HavenAgent-v1.2.5.apk</span>
+                <span class="status-pill status-live">Recommended</span>
+              </div>
+              <p class="file-desc">Standard ARM64 / ARMv7 build for Android phones and tablets (most users).</p>
+            </div>
+            <div class="file-actions">
+              <span id="file-arm64-size" class="file-size">18.7 MB</span>
+              <a id="file-arm64-btn" class="btn btn-primary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5.apk">Download</a>
+            </div>
+          </div>
+
+          <div class="file-row">
+            <div class="file-info">
+              <div class="file-title-line">
+                <span id="file-x86-name" class="file-name">HavenAgent-v1.2.5-x86_64.apk</span>
+                <span class="mono-tag">x86_64</span>
+              </div>
+              <p class="file-desc">For Android emulators and Intel/AMD Chromebooks.</p>
+            </div>
+            <div class="file-actions">
+              <span id="file-x86-size" class="file-size">19.4 MB</span>
+              <a id="file-x86-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5-x86_64.apk">Download</a>
+            </div>
+          </div>
+
+          <div class="file-row">
+            <div class="file-info">
+              <div class="file-title-line">
+                <span id="file-rootfs-name" class="file-name">havenagent-rootfs-arm64.zip</span>
+                <span class="mono-tag">rootfs-v2 · Linux</span>
+              </div>
+              <p class="file-desc">Full built-in native Linux environment (Termux, Python, Node, Git). Downloaded automatically on first run — or download manually here for offline / download-manager install.</p>
+            </div>
+            <div class="file-actions">
+              <span id="file-rootfs-size" class="file-size">381.5 MB</span>
+              <a id="file-rootfs-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/rootfs-v2/havenagent-rootfs-arm64.zip">Download ZIP</a>
+            </div>
+          </div>
+
+          <div class="file-row">
+            <div class="file-info">
+              <div class="file-title-line">
+                <span class="file-name">SHA256SUMS.txt</span>
+                <span class="mono-tag">Verification</span>
+              </div>
+              <p class="file-desc">Official SHA-256 checksums to verify APK authenticity before installing.</p>
+            </div>
+            <div class="file-actions">
+              <span class="file-size">TXT</span>
+              <a id="file-sums-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/SHA256SUMS.txt">Download</a>
+            </div>
+          </div>
+        </div>
+
         <div class="release-notes-box">
           <div class="release-notes-head">
-            <h3>What's New in <span data-version>v1.2.3</span></h3>
+            <h3>What's New in <span data-version>v1.2.5</span></h3>
             <a href="https://github.com/havencraftbd/havenagent-assets/releases" target="_blank" rel="noopener" style="font-size:0.84rem;color:var(--gold);">Full release history ↗</a>
           </div>
           <ul id="release-notes-list" class="release-notes-list">
-            <li>Codex 1-Click Saved Accounts switcher with automatic rotating OAuth refresh-token syncing &amp; clean server restart.</li>
-            <li>Fixed Terminal status bar overlap so code output stays cleanly below your phone notification bar.</li>
-            <li>Universal Quick-Switcher button across all 8 tabs (Chat, Files, IDE, Terminal, Browser, Notes, Run, Muse AI).</li>
+            <li>Unified prompt draft across agent switches: typing, editing, or deleting a prompt stays synced across every agent.</li>
+            <li>Butter-smooth flicker-free mid-chat agent switching keeping exact scroll position, message list, and expanded cards.</li>
+            <li>Mid-chat agent switch inside a project chat automatically preserves the active project workspace.</li>
           </ul>
         </div>
       </div>
