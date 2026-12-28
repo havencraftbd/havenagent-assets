@@ -1,19 +1,21 @@
 (() => {
   const REPO = "havencraftbd/havenagent-assets";
   const FALLBACK = {
-    version: "v1.2.5",
-    arm64Name: "HavenAgent-v1.2.5.apk",
-    arm64Url: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5.apk",
+    version: "v1.2.6",
+    arm64Name: "HavenAgent-v1.2.6.apk",
+    arm64Url: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/HavenAgent-v1.2.6.apk",
     arm64Size: "18.7 MB",
-    x86Name: "HavenAgent-v1.2.5-x86_64.apk",
-    x86Url: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5-x86_64.apk",
+    arm64Sha256: "9de2872812f22523e1ec7d9dc428817967ec15786320a451b79aeade20c48574",
+    x86Name: "HavenAgent-v1.2.6-x86_64.apk",
+    x86Url: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/HavenAgent-v1.2.6-x86_64.apk",
     x86Size: "19.4 MB",
-    sumsUrl: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/SHA256SUMS.txt",
+    sumsUrl: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/SHA256SUMS.txt",
+    permsUrl: "https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/PERMISSIONS.txt",
     releaseUrl: "https://github.com/havencraftbd/havenagent-assets/releases/latest",
     notes: [
-      "Unified prompt draft across agent switches: typing, editing, or deleting a prompt stays synced across every agent.",
-      "Butter-smooth flicker-free mid-chat agent switching keeping exact scroll position, message list, and expanded cards.",
-      "Mid-chat agent switch inside a project chat automatically preserves the active project workspace."
+      "Fixed Light Theme readability across Terminal UI: floating tab pill, quick-switcher icon, sessions drawer, dialogs, and text input bar.",
+      "Hardened mid-chat agent switching so prompt draft carry only triggers when the active chat actually switches.",
+      "Added per-release Security & Verification bundle: SHA256SUMS.txt, PERMISSIONS.txt, pinned signing certificate SHA-256, and direct VirusTotal links."
     ]
   };
 
@@ -45,6 +47,17 @@
     if (sumsLink) sumsLink.href = data.sumsUrl;
     if (sizeLabel && data.arm64Size) sizeLabel.textContent = `ARM64 · ${data.arm64Size}`;
 
+    // Dynamic per-release VirusTotal links
+    if (data.arm64Sha256) {
+      const vtUrl = `https://www.virustotal.com/gui/file/${data.arm64Sha256}`;
+      const trustVt = document.getElementById("trust-vt-link");
+      const vtBtn = document.getElementById("vt-report-btn");
+      if (trustVt) trustVt.href = vtUrl;
+      if (vtBtn) vtBtn.href = vtUrl;
+    }
+    const vtApkName = document.getElementById("vt-apk-name");
+    if (vtApkName) vtApkName.textContent = data.arm64Name;
+
     // Direct Files & Linux Runtime rows
     const fArmName = document.getElementById("file-arm64-name");
     const fArmSize = document.getElementById("file-arm64-size");
@@ -62,6 +75,9 @@
 
     const fSumsBtn = document.getElementById("file-sums-btn");
     if (fSumsBtn) fSumsBtn.href = data.sumsUrl;
+
+    const fPermsBtn = document.getElementById("file-perms-btn");
+    if (fPermsBtn && data.permsUrl) fPermsBtn.href = data.permsUrl;
 
     const notesList = document.getElementById("release-notes-list");
     if (notesList && data.notes && data.notes.length) {
@@ -99,12 +115,17 @@
         const arm64 = assets.find((a) => /^HavenAgent-v.*\.apk$/i.test(a.name) && !a.name.includes("x86_64"));
         const x86 = assets.find((a) => /x86_64\.apk$/i.test(a.name));
         const sums = assets.find((a) => a.name === "SHA256SUMS.txt");
+        const perms = assets.find((a) => a.name === "PERMISSIONS.txt");
+        const arm64Sha256 = arm64 && typeof arm64.digest === "string"
+          ? arm64.digest.replace(/^sha256:/i, "").trim()
+          : FALLBACK.arm64Sha256;
 
-        const parsedNotes = (rel.body || "")
+        const changelogSection = (rel.body || "").split(/\r?\n---\r?\n/)[0];
+        const parsedNotes = changelogSection
           .split(/\r?\n/)
           .map((l) => l.trim())
-          .filter((l) => /^[-*•]\s+/.test(l))
-          .map((l) => l.replace(/^[-*•]\s+/, "").replace(/\*\*/g, "").trim())
+          .filter((l) => /^(?:[-*•]|\d+\.)\s+/.test(l))
+          .map((l) => l.replace(/^(?:[-*•]|\d+\.)\s+/, "").replace(/\*\*/g, "").trim())
           .filter(Boolean);
 
         applyRelease({
@@ -112,10 +133,12 @@
           arm64Name: arm64 ? arm64.name : FALLBACK.arm64Name,
           arm64Url: arm64 ? arm64.browser_download_url : FALLBACK.arm64Url,
           arm64Size: arm64 ? formatMB(arm64.size) : FALLBACK.arm64Size,
+          arm64Sha256: arm64Sha256 || FALLBACK.arm64Sha256,
           x86Name: x86 ? x86.name : FALLBACK.x86Name,
           x86Url: x86 ? x86.browser_download_url : FALLBACK.x86Url,
           x86Size: x86 ? formatMB(x86.size) : FALLBACK.x86Size,
           sumsUrl: sums ? sums.browser_download_url : FALLBACK.sumsUrl,
+          permsUrl: perms ? perms.browser_download_url : FALLBACK.permsUrl,
           releaseUrl: rel.html_url || FALLBACK.releaseUrl,
           notes: parsedNotes.length ? parsedNotes : FALLBACK.notes
         });

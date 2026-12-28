@@ -21,7 +21,7 @@
       <a class="brand" href="#top" aria-label="HavenAgent Home">
         <img class="brand-icon" src="assets/icon.svg" alt="HavenAgent logo" width="34" height="34" />
         <span>HavenAgent</span>
-        <span class="brand-tag" data-version>v1.2.5</span>
+        <span class="brand-tag" data-version>v1.2.6</span>
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
@@ -52,8 +52,8 @@
           </p>
 
           <div class="hero-cta-row">
-            <a id="hero-download-arm64" class="btn btn-primary" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5.apk">
-              <span>Download APK (<span data-version>v1.2.5</span>)</span>
+            <a id="hero-download-arm64" class="btn btn-primary" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/HavenAgent-v1.2.6.apk">
+              <span>Download APK (<span data-version>v1.2.6</span>)</span>
             </a>
             <a id="hero-obtainium-btn" class="btn btn-secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/havencraftbd/havenagent-assets">
               Add to Obtainium
@@ -63,18 +63,21 @@
           <div class="hero-sub-links">
             <span id="arm64-size">ARM64 · 18.7 MB</span>
             <span>·</span>
-            <a id="download-x86" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5-x86_64.apk">x86_64 APK</a>
+            <a id="download-x86" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/HavenAgent-v1.2.6-x86_64.apk">x86_64 APK</a>
             <span>·</span>
             <a id="download-rootfs-hero" href="https://github.com/havencraftbd/havenagent-assets/releases/download/rootfs-v2/havenagent-rootfs-arm64.zip">Linux Runtime (rootfs-v2)</a>
             <span>·</span>
-            <a id="download-sha256" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/SHA256SUMS.txt">SHA256SUMS.txt</a>
+            <a id="download-sha256" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/SHA256SUMS.txt">SHA256SUMS.txt</a>
             <span>·</span>
             <a href="https://github.com/havencraftbd/havenagent-assets/releases" target="_blank" rel="noopener">All Releases</a>
           </div>
 
           <div class="trust-strip">
-            <a class="trust-item trust-item-clean" href="https://www.virustotal.com/gui/file/4b55a879b6b866c8f40ac22163d7ecfbc88e094ff5b385b5173b8e5a341c6530" target="_blank" rel="noopener">
-              ✓ VirusTotal 0/57 Clean
+            <a id="trust-vt-link" class="trust-item trust-item-clean" href="https://www.virustotal.com/gui/file/9de2872812f22523e1ec7d9dc428817967ec15786320a451b79aeade20c48574" target="_blank" rel="noopener">
+              ✓ VirusTotal Per-Release Check
+            </a>
+            <a class="trust-item" href="https://github.com/havencraftbd/havenagent-assets/blob/main/SECURITY.md" target="_blank" rel="noopener">
+              SECURITY.md
             </a>
             <span class="trust-item">Android 7.0+ (No Root)</span>
             <span class="trust-item">Package: <code>ai.havenag</code></span>
@@ -253,18 +256,27 @@
         <div class="security-grid">
           <div class="vt-card">
             <div class="vt-score-row">
-              <div class="vt-ring">0/57</div>
+              <div class="vt-ring">SHA</div>
               <div>
-                <h3 class="vt-title">VirusTotal Verified Clean</h3>
-                <p class="vt-sub">No security vendors flagged <code>HavenAgent-v1.2.3.apk</code>.</p>
+                <h3 class="vt-title">Per-Release Verification</h3>
+                <p class="vt-sub">Inspect <code id="vt-apk-name">HavenAgent-v1.2.6.apk</code> on VirusTotal &amp; verify its signature.</p>
               </div>
             </div>
-            <p style="margin:0 0 1rem;font-size:0.89rem;color:var(--text-secondary);">
-              Zero ad SDKs, zero Firebase Analytics, and zero telemetry — verifiable with <strong>VirusTotal</strong>, <strong>Exodus Privacy</strong>, or <strong>App Manager</strong>. Signed consistently with <code>CN=HavenAgent, O=Haven Team, C=BD</code>.
+            <p style="margin:0 0 0.75rem;font-size:0.89rem;color:var(--text-secondary);">
+              Zero ad SDKs, zero Firebase Analytics, and zero telemetry — independently verifiable with <strong>VirusTotal</strong>, <strong>Exodus Privacy</strong>, <strong>App Manager</strong>, or <strong>PCAPdroid</strong>.
             </p>
-            <a class="btn btn-secondary btn-sm" href="https://www.virustotal.com/gui/file/4b55a879b6b866c8f40ac22163d7ecfbc88e094ff5b385b5173b8e5a341c6530" target="_blank" rel="noopener">
-              Inspect VirusTotal Report ↗
-            </a>
+            <p style="margin:0 0 1rem;font-size:0.82rem;color:var(--text-secondary);word-break:break-all;">
+              <strong>Signing Cert:</strong> <code>CN=HavenAgent, O=Haven Team, C=BD</code><br />
+              <strong>SHA-256:</strong> <code>07b383483b904774a35603230eac4ce87c68d38ac883df7247f3718f718a1768</code>
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+              <a id="vt-report-btn" class="btn btn-secondary btn-sm" href="https://www.virustotal.com/gui/file/9de2872812f22523e1ec7d9dc428817967ec15786320a451b79aeade20c48574" target="_blank" rel="noopener">
+                Inspect on VirusTotal ↗
+              </a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/blob/main/SECURITY.md" target="_blank" rel="noopener">
+                Read SECURITY.md ↗
+              </a>
+            </div>
 
             <div class="hash-box">
               <div class="hash-box-head">
@@ -366,28 +378,28 @@
           <div class="file-row">
             <div class="file-info">
               <div class="file-title-line">
-                <span id="file-arm64-name" class="file-name">HavenAgent-v1.2.5.apk</span>
+                <span id="file-arm64-name" class="file-name">HavenAgent-v1.2.6.apk</span>
                 <span class="status-pill status-live">Recommended</span>
               </div>
               <p class="file-desc">Standard ARM64 / ARMv7 build for Android phones and tablets (most users).</p>
             </div>
             <div class="file-actions">
               <span id="file-arm64-size" class="file-size">18.7 MB</span>
-              <a id="file-arm64-btn" class="btn btn-primary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5.apk">Download</a>
+              <a id="file-arm64-btn" class="btn btn-primary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/HavenAgent-v1.2.6.apk">Download</a>
             </div>
           </div>
 
           <div class="file-row">
             <div class="file-info">
               <div class="file-title-line">
-                <span id="file-x86-name" class="file-name">HavenAgent-v1.2.5-x86_64.apk</span>
+                <span id="file-x86-name" class="file-name">HavenAgent-v1.2.6-x86_64.apk</span>
                 <span class="mono-tag">x86_64</span>
               </div>
               <p class="file-desc">For Android emulators and Intel/AMD Chromebooks.</p>
             </div>
             <div class="file-actions">
               <span id="file-x86-size" class="file-size">19.4 MB</span>
-              <a id="file-x86-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/HavenAgent-v1.2.5-x86_64.apk">Download</a>
+              <a id="file-x86-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/HavenAgent-v1.2.6-x86_64.apk">Download</a>
             </div>
           </div>
 
@@ -415,20 +427,34 @@
             </div>
             <div class="file-actions">
               <span class="file-size">TXT</span>
-              <a id="file-sums-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.5/SHA256SUMS.txt">Download</a>
+              <a id="file-sums-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/SHA256SUMS.txt">Download</a>
+            </div>
+          </div>
+
+          <div class="file-row">
+            <div class="file-info">
+              <div class="file-title-line">
+                <span class="file-name">PERMISSIONS.txt</span>
+                <span class="mono-tag">Verification</span>
+              </div>
+              <p class="file-desc">Exact Android manifest permissions dumped from the release APK via <code>aapt2</code>.</p>
+            </div>
+            <div class="file-actions">
+              <span class="file-size">TXT</span>
+              <a id="file-perms-btn" class="btn btn-secondary btn-sm" href="https://github.com/havencraftbd/havenagent-assets/releases/download/v1.2.6/PERMISSIONS.txt">Download</a>
             </div>
           </div>
         </div>
 
         <div class="release-notes-box">
           <div class="release-notes-head">
-            <h3>What's New in <span data-version>v1.2.5</span></h3>
+            <h3>What's New in <span data-version>v1.2.6</span></h3>
             <a href="https://github.com/havencraftbd/havenagent-assets/releases" target="_blank" rel="noopener" style="font-size:0.84rem;color:var(--gold);">Full release history ↗</a>
           </div>
           <ul id="release-notes-list" class="release-notes-list">
-            <li>Unified prompt draft across agent switches: typing, editing, or deleting a prompt stays synced across every agent.</li>
-            <li>Butter-smooth flicker-free mid-chat agent switching keeping exact scroll position, message list, and expanded cards.</li>
-            <li>Mid-chat agent switch inside a project chat automatically preserves the active project workspace.</li>
+            <li>Fixed Light Theme readability across Terminal UI: floating tab pill, quick-switcher icon, sessions drawer, dialogs, and text input bar.</li>
+            <li>Hardened mid-chat agent switching so prompt draft carry only triggers when the active chat actually switches.</li>
+            <li>Added per-release Security &amp; Verification bundle: SHA256SUMS.txt, PERMISSIONS.txt, pinned signing certificate SHA-256, and direct VirusTotal links.</li>
           </ul>
         </div>
       </div>
@@ -442,6 +468,7 @@
       </div>
       <div class="footer-links">
         <a href="https://github.com/havencraftbd/havenagent-assets/releases/latest" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/havencraftbd/havenagent-assets/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a>
         <a href="https://github.com/havencraftbd/havenagent-assets/wiki" target="_blank" rel="noopener">Wiki</a>
         <a href="https://github.com/havencraftbd/havenagent-assets/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
         <a href="https://github.com/havencraftbd/havenagent-assets/issues/new?template=bug_report.md" target="_blank" rel="noopener">Report a Bug</a>
