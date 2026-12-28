@@ -23,21 +23,16 @@ Never install an APK claiming to be HavenAgent whose signing certificate SHA-256
 
 ---
 
-## 2. Security Architecture & Current Controls
+## 2. Security Architecture & Controls
 
-| Layer | Current Implementation |
+| Layer | Implementation |
 | :--- | :--- |
 | **Android Backup Protection** | `android:allowBackup="false"` is enforced in `AndroidManifest.xml` so Android Cloud Backup and `adb backup` cannot extract app tokens, configs, or private data. |
-| **SFTP / SSH Credential Encryption** | Saved SFTP server passwords and passphrases are encrypted using **Android Keystore (`AES`)** (`SftpServerStore`) rather than stored in plaintext. |
+| **Android Keystore AES-256-GCM Encryption** | Saved SFTP credentials (`SftpServerStore`) and app-level authentication/SSH secrets (`AuthPreferences`: OAuth tokens, bridge security token, SSH password/key/passphrase, custom edge auth header) are encrypted at rest using **Android Keystore AES-256-GCM** (`KeystoreSecretCipher`). |
 | **App-Private Isolation** | Chat history, agent sessions, and CLI configs live inside Android's per-app private data directory (isolated by the Android OS sandbox on non-rooted devices). |
 | **Log & Crash Report Scrubbing** | Shared developer logs and crash reports pass through `CrashReportScrubber`, automatically redacting API keys, bearer/OAuth tokens, email addresses, and IP addresses. |
-| **Fail-Closed Auto-Updater** | The built-in updater downloads APKs to private app cache and verifies the SHA-256 hash against `SHA256SUMS.txt` / GitHub release digests before handing off to Android's package installer. If verification fails or checksums are missing, installation is refused. Android's package installer also enforces signing-key continuity on in-place updates. |
+| **Fail-Closed Auto-Updater (SHA-256 + Pinned Signature)** | Before opening Android's package installer, `AppUpdateManager` verifies **both** the APK's SHA-256 checksum (`SHA256SUMS.txt` / GitHub release digest) **and** its signing certificate SHA-256 (`07b38348...`) and package ID (`ai.havenag`). Any mismatch deletes the downloaded APK and refuses installation. |
 | **Zero Trackers / Zero Ads** | No Firebase Analytics, no Crashlytics, no Facebook SDK, no ad networks, and no Haven Team proxy/middleman server. |
-
-### Active Security Hardening Roadmap
-We are actively hardening two remaining areas for upcoming releases:
-1. **Explicit Updater Signature Check:** Adding an in-app `PackageManager` signing-certificate digest check (`07b38348...`) before launching Android's installer UI.
-2. **Unified Keystore Encryption:** Migrating app-level preference tokens (`AuthPreferences`) to Android Keystore-backed AES encryption alongside SFTP credentials.
 
 ---
 
@@ -112,5 +107,5 @@ Just like official **Termux**, HavenAgent sets `targetSdk 28` because Android 10
 If you discover a security issue in HavenAgent:
 
 1. **Do not** open a public issue with exploit details or exposed credentials.
-2. Report it privately using [**GitHub Security Advisories**](https://github.com/havencraftbd/havenagent-assets/security/advisories/new) on this repository.
+2. Report it privately using [**GitHub Security Advisories**](https://github.com/havencraftbd/havenagent-assets/security/advisories/new) on the public releases repository.
 3. Include steps to reproduce, affected version, and Android version. We will investigate and respond promptly.
