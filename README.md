@@ -25,7 +25,8 @@
 [![Wiki & Docs](https://img.shields.io/badge/Wiki-Full%20Docs-10B981?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/wiki)
 [![Official Website](https://img.shields.io/badge/Website-GitHub%20Pages-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://havencraftbd.github.io/havenagent-assets/)
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F57%20Clean-22C55E?style=flat-square&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4b55a879b6b866c8f40ac22163d7ecfbc88e094ff5b385b5173b8e5a341c6530)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Per--Release%20Check-22C55E?style=flat-square&logo=virustotal&logoColor=white)](#-security-privacy--verification)
+[![Security Policy](https://img.shields.io/badge/Security-Verify%20APK-0F766E?style=flat-square&logo=shield&logoColor=white)](SECURITY.md)
 [![Uptodown](https://img.shields.io/badge/Uptodown-Coming%20Soon-00AAD5?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
 [![APKPure](https://img.shields.io/badge/APKPure-Coming%20Soon-24CD77?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
 [![APKMirror](https://img.shields.io/badge/APKMirror-Coming%20Soon-FF8B14?style=flat-square&logo=android&logoColor=white)](https://github.com/havencraftbd/havenagent-assets/releases/latest)
@@ -38,7 +39,7 @@
 [Download](#-download) •
 [AI Agents](#-four-real-ai-coding-agents--muse-ai) •
 [Features](#-core-features) •
-[Security & Privacy](#-security-privacy--verification) •
+[Security & Verification](SECURITY.md) •
 [Permissions](#-permissions-explained) •
 [Install Guide](#-quick-installation) •
 [Troubleshooting](#-android-12-phantom-process-killer) •
@@ -84,7 +85,8 @@ All official **HavenAgent** APKs and Linux runtime packages are published right 
 | **`HavenAgent-vX.X.X.apk`** | **ARM64 / ARMv7** | Standard Android phones & tablets *(most users)* |
 | **`HavenAgent-vX.X.X-x86_64.apk`** | **x86_64** | Android emulators & Intel/AMD Chromebooks |
 | **`SHA256SUMS.txt`** | **Verification** | SHA-256 checksums for verifying APK integrity on every release |
-| **`havenagent-rootfs-arm64.zip`** | **ARM64** | Full built-in Linux environment *(downloaded automatically inside the app from [`rootfs-v2`](https://github.com/havencraftbd/havenagent-assets/releases/tag/rootfs-v2))* |
+| **`PERMISSIONS.txt`** | **Verification** | Exact Android manifest permissions dumped from the release APK via `aapt2` |
+| **`havenagent-rootfs-arm64.zip`** | **ARM64** | Full built-in Linux environment *(downloaded automatically inside the app from [`rootfs-v2`](https://github.com/havencraftbd/havenagent-assets/releases/tag/rootfs-v2) with `SHA256SUMS.txt`)* |
 
 ### Official Distribution Channels
 - **GitHub Releases (Official Primary):** [havencraftbd/havenagent-assets/releases](https://github.com/havencraftbd/havenagent-assets/releases/latest)
@@ -154,18 +156,26 @@ HavenAgent runs the **official CLIs** inside its native on-device Linux environm
 
 HavenAgent is **`100% Free · No Ads · Zero Tracking · Local-First`**:
 
-- **Zero Ads & Zero Trackers:** No ad networks, no Firebase Analytics, no Facebook SDK, and no telemetry — you can independently inspect the APK using **Exodus Privacy** or **App Manager** (`0 Trackers`).
+- **Zero Ads & Zero Trackers:** No ad networks, no Firebase Analytics, no Facebook SDK, and no telemetry — independently verify `0 Trackers` with **Exodus Privacy** or **App Manager**, or inspect live traffic with **PCAPdroid** / **NetGuard** (see full [**Security & Verification Guide (`SECURITY.md`)**](SECURITY.md)).
 - **No Middleman Server:** Your files, API keys, chats, and OAuth tokens stay strictly on your device (or your own VPS/PC in Remote mode). HavenAgent connects directly from your phone to the AI providers you sign in to.
-- **VirusTotal Verified (`0 / 57` Clean):** No security vendors flagged the official APK — inspect the full [**`HavenAgent-v1.2.3.apk` VirusTotal Report**](https://www.virustotal.com/gui/file/4b55a879b6b866c8f40ac22163d7ecfbc88e094ff5b385b5173b8e5a341c6530) (`CN=HavenAgent, O=Haven Team, C=BD`).
-- **Consistent Signing Key & SHA-256 Checksums:** Every official release from `v1.0.0` onward is signed with the same Haven Team release key and includes `SHA256SUMS.txt` so you can verify your downloaded APK before installing:
+- **Per-Release VirusTotal & Permissions Audit:** Every GitHub release automatically includes direct **VirusTotal** links for that exact release's APK SHA-256 hashes, `SHA256SUMS.txt`, and `PERMISSIONS.txt` (`aapt2 dump permissions`) so you never rely on an outdated scan.
+- **Pinned Signing Certificate (`v1.0.0`+):** Every official release is built in GitHub Actions CI and signed with the same Haven Team release key:
+  - **DN:** `CN=HavenAgent, O=Haven Team, C=BD`
+  - **SHA-256:** `07b383483b904774a35603230eac4ce87c68d38ac883df7247f3718f718a1768`
 
 ```bash
-# Linux / macOS / Termux
+# Verify file checksum (Linux / macOS / Termux)
 sha256sum -c SHA256SUMS.txt
 
-# Windows PowerShell
+# Verify signing certificate
+apksigner verify --print-certs HavenAgent-vX.X.X.apk
+
+# Windows PowerShell checksum
 Get-FileHash HavenAgent-vX.X.X.apk -Algorithm SHA256
 ```
+
+> [!NOTE]
+> **Third-Party Accounts & ToS:** Multi-account switching features (`Antigravity`, `Codex`, `Muse AI`) manage local login sessions on your device for convenience. Users are responsible for following each AI provider's Terms of Service and rate-limit policies.
 
 ### 🛡️ Permissions Explained
 Every sensitive permission in HavenAgent is **optional** and requested only when you use the feature that needs it:
